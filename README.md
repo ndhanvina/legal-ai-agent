@@ -41,6 +41,15 @@ document archive."*
 
 ## Installation instructions
 
+## Tech Stack
+
+- Python
+- FastAPI
+- Langchain
+- LangGraph
+- chromaDB
+- GroqAPI
+
 ## API Examples
 
 ## Evaluation Approach
